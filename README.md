@@ -1,6 +1,6 @@
-# FirebirdShop
+# SupplyChain in MySQL
 
-Uma API moderna de e-commerce construída com backend FastAPI e banco de dados Mysql. Essa aplicação havia sido desenvolvida para utilizar o banco FIrebird, então se encontrar citações a ele nas configurações, por gentileza, ignore.
+Uma API moderna de e-commerce construída com backend FastAPI e banco de dados Mysql. Essa aplicação havia sido desenvolvida para utilizar o banco Firebird, então se encontrar citações a ele nas configurações, por gentileza, ignore.
 
 ## Estrutura do Projeto
 
