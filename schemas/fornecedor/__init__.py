@@ -1,0 +1,1 @@
+from .fornecedor import Fornecedor, FornecedorCreate, FornecedorUpdate, FornecedorBase
